@@ -1,2 +1,2 @@
-# m-dulo_3
+# modulo_3
 Repositorio para el módulo 3
